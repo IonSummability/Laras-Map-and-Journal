@@ -1,0 +1,7 @@
+RELEASE AUDIT — 2026-11-28
+Environment: Linux x86_64, CPython 3.13.5, Tk via Xvfb.
+Input: TRR_Explorers_Journal_v0.18_RC(2).zip.
+Original RC: 63 unittest tests passed; all six GUI scripts passed.
+Staged v1.0: all Python files compile to bytecode; 63 unittest tests passed.
+GUI tests were run on the original RC; the only runtime source difference
+is the displayed version label. No behavior changes.

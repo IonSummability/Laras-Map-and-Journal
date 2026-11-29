@@ -1,0 +1,14 @@
+Lara’s Map and Journal v1.0 (packaging revision of v0.18 RC)
+Distributed under GPL-3.0; see LICENSE.
+
+Memory offsets, entity layout and active engine detection adapted from
+Burn's Tomb Raider Remastered Multiplayer, commit
+78ea92cccb5fad00256781b4332c097cd801cb0c (2026-10-08 archive).
+https://github.com/burn-sours/tomb-raider-remastered-multiplayer
+Relevant source: client/games/trr-123/game.js and patches/patch5.4,
+patches/patch5.3 (Steam). This package contains newly written standalone
+Python overlay code; no original game binaries or multiplayer client.
+Room and sector layouts use numeric offsets; compatibility was previously
+cross-checked against locally provided game binaries. No patched engine
+binaries or Gold Edition source files are included. Not affiliated with the game
+publisher or the original multiplayer project.

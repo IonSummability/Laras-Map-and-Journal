@@ -1,0 +1,21 @@
+COMPATIBILITY / RELEASE GATE
+Target: Windows x64, Steam Tomb Raider I–III Remastered Build 25209630,
+Challenge Mode Update 4. Gold Edition legacy compatibility retained.
+
+Game-memory integration implemented in the supplied RC and unchanged in v1.0:
+- Detect tomb123.exe, active engine index via RVA 0xF0438.
+- Steam-first profile selection for TR1/TR2/TR3; legacy fallback after
+  snapshot validation. TR1 shares its core profile across both variants.
+- Variant-specific camera and entity offsets; room bounds, pointer and module
+  range checks; transition consistency checks.
+- ReadProcessMemory with OpenProcess access 0x1010 (query limited information
+  and VM read). No WriteProcessMemory, injection, or game-file writes.
+- Photo Mode hiding uses executable RVA 0x38f774.
+
+Evidence: NOTICE attributes offsets to Burn’s upstream project. No game binaries
+were supplied for this audit. Steam build ID is a target, not detected or
+verified by the application; profile selection is heuristic, not build detection.
+The legacy fallback is not a guarantee of all Gold Edition versions.
+Native Windows execution, EXE construction, unmodified Steam live gameplay,
+Gold Edition live gameplay, XInput, focus, clipping and Windows audio have
+not been independently verified in this Linux environment.

@@ -1,0 +1,51 @@
+{
+  "size": 500,
+  "opacity": 0.91,
+  "pixels_per_tile": 20,
+  "height_mode": "nearby",
+  "hotkeys": {
+    "toggle": "SCROLL_LOCK",
+    "zoom_in": "NUMPAD_ADD",
+    "zoom_out": "NUMPAD_SUBTRACT",
+    "toggle_height": "NUMPAD_MULTIPLY",
+    "toggle_atlas": "INSERT"
+  },
+  "shape": "square",
+  "theme": "auto",
+  "labels": {
+    "header": true,
+    "elevation": true,
+    "exploration": true,
+    "large_text": true,
+    "compass": true,
+    "vertical_links": false
+  },
+  "rotation": "fixed",
+  "ornate_border": true,
+  "markers_enabled": true,
+  "markers": {
+    "pickup": true,
+    "key": true,
+    "switch": true,
+    "closed": true,
+    "open": false
+  },
+  "gamepad_enabled": true,
+  "interactive_atlas": true,
+  "text_scales": {
+    "mini": 100,
+    "survey": 100,
+    "keyboard": 100
+  },
+  "hide_photo": true,
+  "gamepad_shortcut": {
+    "mode": "Disabled",
+    "first": "View",
+    "second": "R3"
+  },
+  "minimap_position": {
+    "x": 100,
+    "y": 0
+  },
+  "floor_group": "Balanced"
+}

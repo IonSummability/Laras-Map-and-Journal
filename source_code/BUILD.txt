@@ -1,0 +1,35 @@
+WINDOWS BUILD (maintainer only)
+Install official 64-bit CPython 3.14 with Tcl/Tk and the Python launcher.
+Run Build Windows EXE.bat from an extracted writable source folder. The
+script creates a private virtual environment and installs PyInstaller 6.16.0.
+Internet access is needed for that initial installation. The app itself uses
+only Python standard-library modules. Build uses one-directory windowed mode;
+all runtime dependencies stay in _internal. Do not distribute the EXE alone.
+The script creates a clean playable ZIP under release/ and includes the source
+ZIP, runtime notices and GPL license. Tests remain only in the source ZIP.
+No user journals are copied into either archive. Keep your personal data separate.
+Run python -m unittest discover -v to execute regression tests; GUI scripts
+can be run individually with a display, including test_shortcut_gui.py.
+For source updates, overwrite the source files in the existing build folder
+without removing runtime-licenses/ or the private build environment.
+If manually arranging the Nexus distribution, replace the EXE, entire
+_internal runtime folder, README and corresponding source together. You may
+place the extracted corresponding source in _internal/source code; keep its
+license/build files. Omit settings.json from the clean playable upload if you
+want built-in defaults, but retain it in the source/build folder. The Windows build recipe itself has
+not been executed here. Review bundled runtime licenses and test on Windows
+before Nexus upload. Keep the corresponding source available with binaries.
+
+If the official Python installer omits Tcl/Tk license files, the packaging
+step intentionally stops. Obtain matching upstream license texts for the
+installed Tcl/Tk versions (inspect tkinter.Tcl().eval('info patchlevel')
+and tkinter.Tk().tk.call('package','require','Tk') on Windows). Save them
+as runtime-licenses/Tcl.txt and runtime-licenses/Tk.txt next to the build
+script, then rerun the script. Python license override: runtime-licenses/Python.txt.
+Do not substitute unrelated license versions.
+
+Control panel revision: if Tcl/Tk notices are missing, package_release.py
+also checks the official installer's tcllicense.terms/tklicense.terms names.
+For Tcl/Tk 8.6.15 it can restore the previously downloaded matching notices
+from Documents/Laras_Map_Runtime_Licenses or Windows/system32/runtime-licenses.
+If no matching backup or installed notice exists, packaging still stops.
